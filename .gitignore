@@ -1,0 +1,10 @@
+.env
+.telegram_offset
+__pycache__/
+.claude/
+.agents/
+.agent/
+_agents/
+_agent/
+*.pyc
+.DS_Store
